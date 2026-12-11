@@ -10,6 +10,14 @@ and this project adheres to
 
 ---
 
+## [0.6.3] - 2026-12-10
+
+### Fixed
+
+- Fixed a warning message in `PrimaExLogger.replace_invalid_utf8()`
+
+---
+
 ## [0.6.2] - 2026-11-25
 
 ### Fixed
@@ -94,7 +102,8 @@ and this project adheres to
 ## [0.2.5] - 2022-06-16
 
 
-[Unreleased]: https://github.com/primait/prima_ex_logger/compare/0.6.2...HEAD
+[Unreleased]: https://github.com/primait/prima_ex_logger/compare/0.6.3...HEAD
+[0.6.3]: https://github.com/primait/prima_ex_logger/compare/0.6.2...0.6.3
 [0.6.2]: https://github.com/primait/prima_ex_logger/compare/0.6.1...0.6.2
 [0.6.1]: https://github.com/primait/prima_ex_logger/compare/0.6.0...0.6.1
 [0.6.0]: https://github.com/primait/prima_ex_logger/compare/0.5.1...0.6.0

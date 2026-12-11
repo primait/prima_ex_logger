@@ -111,7 +111,7 @@ defmodule PrimaExLogger do
       case :unicode.characters_to_binary(binary) do
         {:error, valid, invalid} ->
           size = invalid_sequence_size(invalid)
-          <<_::binary-size(size), rest::binary>> = invalid
+          <<_::binary-size(^size), rest::binary>> = invalid
           valid <> "\uFFFD" <> replace_invalid_utf8(rest)
 
         {:incomplete, valid, _rest} ->
